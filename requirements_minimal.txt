@@ -1,0 +1,6 @@
+# Minimal requirements for Interview Scheduling Bot
+# Only the essential packages needed to run the web interface
+
+streamlit
+plotly
+pandas 

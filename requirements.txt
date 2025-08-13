@@ -1,0 +1,52 @@
+# Core dependencies for Interview Scheduling Bot
+# Install with: pip install -r requirements.txt
+
+# Streamlit web interface - REQUIRED
+streamlit>=1.28.0
+plotly>=5.15.0
+pandas>=2.0.0
+
+# Data handling and utilities - REQUIRED
+python-dateutil>=2.8.0
+pytz>=2023.3
+# Calendar invites - REQUIRED for .ics emails
+ics>=0.7.2
+
+# Configuration and environment
+python-dotenv>=0.19.0
+
+# Calendar integration (OPTIONAL - install only if needed)
+# Uncomment the lines below if you want Google Calendar integration:
+# google-api-python-client>=2.100.0
+# google-auth-httplib2>=0.1.0
+# google-auth-oauthlib>=1.0.0
+
+# Uncomment the lines below if you want Microsoft Graph/Outlook integration:
+# msal>=1.20.0
+# msgraph-core>=0.2.0
+
+# Development and testing (OPTIONAL)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+# Note: smtplib and sqlite3 are built into Python standard library
+
+# Optional: For enhanced natural language processing
+# Uncomment if you want to add more advanced NLP features
+# nltk==3.8.1
+# spacy==3.7.2
+
+# Optional: For web interface (if extending to web app)
+# flask==3.0.0
+# fastapi==0.104.1
+# uvicorn==0.24.0
+
+# Optional: For advanced calendar parsing
+# icalendar==5.0.11
+
+# Optional: For encryption (if enabling database encryption)
+# cryptography==41.0.8
+
+# Note: Some packages like smtplib and sqlite3 are part of Python standard library
+# and don't need to be installed separately 
